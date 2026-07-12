@@ -1,0 +1,32 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "1) Train Mask Detector",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/train_mask_detector.py",
+      "console": "integratedTerminal",
+      "args": ["--dataset", "dataset", "--model", "mask_detector.h5", "--epochs", "20"],
+      "justMyCode": true
+    },
+    {
+      "name": "2) Detect Mask - Image",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/detect_mask_image.py",
+      "console": "integratedTerminal",
+      "args": ["--image", "examples/example_01.jpg", "--model", "mask_detector.h5"],
+      "justMyCode": true
+    },
+    {
+      "name": "3) Detect Mask - Webcam",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${workspaceFolder}/detect_mask_video.py",
+      "console": "integratedTerminal",
+      "args": ["--model", "mask_detector.h5"],
+      "justMyCode": true
+    }
+  ]
+}

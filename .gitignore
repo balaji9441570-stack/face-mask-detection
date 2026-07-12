@@ -1,0 +1,7 @@
+venv/
+__pycache__/
+*.pyc
+dataset/with_mask/*
+dataset/without_mask/*
+!dataset/with_mask/.gitkeep
+!dataset/without_mask/.gitkeep
